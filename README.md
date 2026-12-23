@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://github.com/arpitsingh404.png?size=200" width="110" alt="Arpit Singh" />
-
 # ⚔️ InSafeLabs v2
 
 ### Local-first offensive-security platform — 131 tools, vuln suite, playbooks & AI agent
